@@ -1,57 +1,59 @@
-<!DOCTYPE html>
+<<!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel de control GameDex">
     <title>GameDex - Master Admin</title>
-    <link rel="icon" href="" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-<body>
 
-    <header>
-        <h1 id="main-title">Control de Misión 🎮</h1>
-        <p id="main-title" class="subtitle">Sistemas Transaccionales Activos</p>
-    </header>
+<header>
+    <h1 id="main-title">Control de Misión 🎮</h1>
+    <p class="subtitle">Sistemas Transaccionales Activos</p>
+</header>
 
-    <main>
-        <section class=""> <label for=" character Input ">Nombre del Héroe:</label>
-            <input type="text" id="characterInput" placeholder="Ej: Mario" />
-            
-            <a href="search.html">
-                <button type="button" id="btnSearch">Buscar</button>
-            </a>
-        </section>
+<main>
 
-        <article class="data-display">
-            <h2>Panel de Resultados</h2>
-            <img src="" width="100" height="100">
+<section>
+    <label for="characterInput">Nombre del Héroe:</label>
+    <input type="text" id="characterInput" placeholder="Ej: Mario">
 
-            <div class="stats-grid">
-                <p>Estadísticas del Servidor:
-                    <ul>
-                        <li>Latencia: 20ms</li>
-                        <li>Estado: Online
-                    </ul>
-                </p>
-            </div>
-        </article>
-        
-        <article id="characterInput" class="result-card">
-            <p id="message">Elige un personaje para ver sus stats.</p>
-        </article>
-    </main>
+    <a href="search.html">
+        <button type="button" id="btnSearch">Buscar</button>
+    </a>
+</section>
 
-    <footer>
-        <div id="footer-data">
-            <p>&copy; 2026 GameDex Corp - Cloud Ready</p>
-            </div>
-        </div>
-    </footer>
+<article class="data-display">
+    <h2>Panel de Resultados</h2>
+    <img src="images/placeholder.png" width="100" height="100" alt="Imagen del personaje">
 
-    <script src="js/script.js">
+    <div class="stats-grid">
+        <p>Estadísticas del Servidor:</p>
+        <ul>
+            <li>Latencia: 20ms</li>
+            <li>Estado: Online</li>
+        </ul>
+    </div>
+</article>
+
+<article class="result-card">
+    <p id="message">Elige un personaje para ver sus stats.</p>
+</article>
+
+</main>
+
+<footer>
+    <div id="footer-data">
+        <p>&copy; 2026 GameDex Corp - Cloud Ready</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
 </body>
+</html>
